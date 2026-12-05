@@ -18,7 +18,7 @@ Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 ### 1️⃣ Instale um harness
 
-Recomendamos o **Claude Code** e o **Google Antigravity**, onde o Claude Code é considerado o melhor Harness e o Antigravity que tem limites de uso generosos para quem está começando, sem custos. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
+Recomendamos o **Claude Code** e o **Google Antigravity**, onde o Claude Code é considerado o melhor Harness e o Antigravity que tem limites de uso generosos para quem está começando (sem custos). Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
 
 | Harness | Documentação oficial |
 |---------|----------------------|
@@ -32,10 +32,10 @@ Recomendamos o **Claude Code** e o **Google Antigravity**, onde o Claude Code é
 
 Baixe este repositório do jeito mais simples para você:
 
-- **Com Git:** no terminal, rode `git clone https://github.com/Alexz96/Cybersec-ai-agent.git`
+- **Com Git:** no terminal, rode `git clone https://github.com/Alexz96/cibersec-ai-agent.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `Cybersec-ai-agent`; pelo .zip, `Cybersec-ai-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu especialista de cibersegurança da DIO.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `cibersec-ai-agent`; pelo .zip, `cibersec-ai-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu especialista de cibersegurança da DIO.
 
 ### 3️⃣ Converse
 
