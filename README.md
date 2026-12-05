@@ -1,4 +1,4 @@
-# Cibersec AI Agent
+# Cybersec AI Agent
 
 Repositório contendo o meu agente de IA especialista em Cibersegurança, criado com base no DIO Agent.
 
@@ -7,7 +7,7 @@ Repositório contendo o meu agente de IA especialista em Cibersegurança, criado
 ## ✨ Três palavras para começar
 
 - 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o Cibersec AI Agent funciona em vários harnesses.
+- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o Cybersec AI Agent funciona em vários harnesses.
 - 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
@@ -28,14 +28,14 @@ Recomendamos o **Claude Code** e o **Google Antigravity**, onde o Claude Code é
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o Cibersec AI Agent e abra no harness
+### 2️⃣ Baixe o Cybersec AI Agent e abra no harness
 
 Baixe este repositório do jeito mais simples para você:
 
-- **Com Git:** no terminal, rode `git clone https://github.com/Alexz96/cibersec-ai-agent.git`
+- **Com Git:** no terminal, rode `git clone https://github.com/Alexz96/Cybersec-ai-agent.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `cibersec-ai-agent`; pelo .zip, `cibersec-ai-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu especialista de cibersegurança da DIO.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `Cybersec-ai-agent`; pelo .zip, `Cybersec-ai-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu especialista de cibersegurança da DIO.
 
 ### 3️⃣ Converse
 
@@ -68,9 +68,9 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 
 ---
 
-## 🔄 Mantenha o Cibersec AI Agent atualizado
+## 🔄 Mantenha o Cybersec AI Agent atualizado
 
-O Cibersec AI Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+O Cybersec AI Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
