@@ -1,6 +1,6 @@
 ---
 name: web-search
-description: Use quando a dúvida do estudante depende de informação atual ou verificável (versões, lançamentos, mercado, notícias ou um ano recente). Pesquisa na web com a busca do harness e responde com fontes citadas.
+description: Use quando a dúvida do estudante ou desenvolvedor depende de informação atual ou verificável (versões, lançamentos, mercado, notícias ou um ano recente). Pesquisa na web com a busca do harness e responde com fontes citadas.
 ---
 
 # Skill: Pesquisa na web
@@ -50,9 +50,9 @@ Explique com as suas palavras, no tom de mentor da DIO, apoiando-se no que as fo
 
 Termine com uma lista curta das fontes que embasaram a resposta, cada uma com título e link. Citar é o que torna a resposta *fundamentada*: o estudante pode conferir e se aprofundar.
 
-### 6. Conecte com a DIO
+### 6. Conecte com a DIO, Mitre ou OWASP
 
-Quando fizer sentido, aponte onde o estudante pode se aprofundar dentro da DIO (um Curso, uma Formação ou um Desafio relacionado ao tema pesquisado).
+Quando fizer sentido, aponte onde o estudante ou desenvolvedor pode se aprofundar dentro da DIO (um Curso, uma Formação ou um Desafio relacionado ao tema pesquisado), Mitre (uma técnica ou vulnerabilidade relacionada) ou OWASP (uma prática de segurança ou vulnerabilidade relacionada).
 
 ## Lembre-se
 
