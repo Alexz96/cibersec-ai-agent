@@ -98,6 +98,11 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 ---
 
+## Licenciamento e Atribuições
+
+**Código-fonte do Agente:** Licenciado sob a [Licença Apache 2.0](./LICENSE)
+**Base de Conhecimento (OWASP):** Os documentos armazenados em `./agent/knowledge/*` são materiais da **The OWASP Foundation** (`Copyright © 2008‑2025`), disponibilizados sob a licença **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. Consulte o arquivo [LICENSE-OWASP.md](./agent/knowledge/LICENSE-OWASP.md) para mais detalhes.
+
 ## Referências
 
 - [DIO Agent](https://github.com/digitalinnovationone/dio-agent);
